@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260413212815UMMIW6</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026041321281589Q64H</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Propuesta para el alumnado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>L&apos;intierru del &quot;bro&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Mario García Rodríguez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776027317826</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1776027584005-22mrffalc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción de sesiones</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de sesiones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776027584005-22mrffalc</odePageId>
+      <odeBlockId>block-1776027586703-9n4wcxjzo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776027584005-22mrffalc</odePageId>
+          <odeBlockId>block-1776027586703-9n4wcxjzo</odeBlockId>
+          <odeIdeviceId>idevice-1776027586699-ply1taqq0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Descripción de sesiones</h1>
+<p style="text-align: justify;"><em>L'intierru del bro </em>es una unidad didáctica que se desarrollará en cinco sesiones, cuya descripción concretamos a continuación:</p>
+<h2 style="text-align: justify;">Primera sesión</h2>
+<p style="text-align: justify;">La primera sesión seguirá un esquema tripartito. En primer lugar, partiremos de una conversación inicial sobre el uso del <em>bro</em>: ¿recurren a él?, ¿de dónde procede?, ¿a qué sustituye?, ¿les incomoda?...</p>
+<p style="text-align: justify;">Seguidamente, procederemos con la visualización y escucha de dos vídeos del creador de contenido <em>Ser asturianu: </em>el primero de ellos explicará a nuestro alumnado por qué debemos escribir "calla, ho" en lugar de "calla, oh", de modo que nos aproximaremos sucintamente a ciertos conceptos gramaticales abordados en sesiones futuras.  Por su parte, el segundo vídeo mostrará de forma ficticia y humorística cómo sonaría nuestra manera de hablar si no existiera la lengua asturiana.</p>
+<p style="text-align: justify;">Con todo ello, el alumnado rellenará una ficha donde se incluirán actividades relacionadas con ambos vídeos, de modo que se trabaje la <strong>comprensión oral </strong>en lengua asturiana -criterio de evaluación 2.1- y la <strong>reflexión sobre la diversidad lingüística</strong> y la importancia de la lengua y la cultura asturiana -criterios 1.2. y 5.1.-.</p>
+<h2 style="text-align: justify;">Segunda sesión</h2>
+<p style="text-align: justify;">Habiendo proporcionado diferentes manuales a nuestro alumnado -<em>Averamientu a la llingua asturiana</em>, Ramón d'Andrés y<em> Gramática de la Llingua Asturiana</em>, Academia de la Llingua Asturiana-, platearemos la creación de <strong>infografía interactiva. </strong>En ella, el alumnado ha de volcar los contenidos relativos a los apócopes -"ho, ne, nin, manín..."-, propios de Asturias, de tal manera que se defina cuáles son su características gramaticales primordiales y la función comunicativa que cumplen. Se tendrán en cuenta los criterios de evaluación 6.1. y 9.3.</p>
+<h2 style="text-align: justify;">Tercera sesión</h2>
+<p style="text-align: justify;">En la tercera sesión se trabajará la producción escrita en lengua asturiana -criterios de evaluación 5.1 y 5.2.-. Para ello, se creará un diseño de Canva colaborativo donde el alumnado, distribuido en grupos de cinco personas, tendrá que diseñar un <strong>cartel publicitario </strong>y un <em>slogan</em>, con los que se anime al resto de compañeros y compañeras a usar vocativos autóctonos como <em>manín</em>, <em>monín </em>y <em>nin </em>en detrimento de <em>bro</em>. No obstante, antes de acometer esta tarea, se necesitaría llevar a cabo un breve repaso de los recursos de los que echan mano la publicidad, con el fin de proveer al alumnado de los saberes necesarios. La aplicación utilizada será también Canva y, si se precisara algún tipo de imagen, podrían acudir a Crayon IA.</p>
+<h2 style="text-align: justify;">Cuarta y quinta sesión</h2>
+<p style="text-align: justify;">Las últimas dos sesiones se destinarán no solo a la <strong>grabación de un vídeo</strong> con el que se difunda el mensaje de nuestro estudiantado, sino también al <strong>diseño del guion</strong> que esquematice el contenido del mismo. Antes de comenzar a grabar, necesitamos delimitar nítidamente las partes del producto final y su distribución. Por ello, es necesario dedicar 55 minutos previos a esta tarea. El criterio 3.1, relativo a la producción oral- y el 6.1., con el que se evalúa la realización de trabajos que versen sobre elementos curriculares, serán evaluados en este producto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776027586699-ply1taqq0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Descripción de sesiones</h1>\n<p style=\"text-align: justify;\"><em>L'intierru del bro </em>es una unidad didáctica que se desarrollará en cinco sesiones, cuya descripción concretamos a continuación:</p>\n<h2 style=\"text-align: justify;\">Primera sesión</h2>\n<p style=\"text-align: justify;\">La primera sesión seguirá un esquema tripartito. En primer lugar, partiremos de una conversación inicial sobre el uso del <em>bro</em>: ¿recurren a él?, ¿de dónde procede?, ¿a qué sustituye?, ¿les incomoda?...</p>\n<p style=\"text-align: justify;\">Seguidamente, procederemos con la visualización y escucha de dos vídeos del creador de contenido <em>Ser asturianu: </em>el primero de ellos explicará a nuestro alumnado por qué debemos escribir \"calla, ho\" en lugar de \"calla, oh\", de modo que nos aproximaremos sucintamente a ciertos conceptos gramaticales abordados en sesiones futuras.  Por su parte, el segundo vídeo mostrará de forma ficticia y humorística cómo sonaría nuestra manera de hablar si no existiera la lengua asturiana.</p>\n<p style=\"text-align: justify;\">Con todo ello, el alumnado rellenará una ficha donde se incluirán actividades relacionadas con ambos vídeos, de modo que se trabaje la <strong>comprensión oral </strong>en lengua asturiana -criterio de evaluación 2.1- y la <strong>reflexión sobre la diversidad lingüística</strong> y la importancia de la lengua y la cultura asturiana -criterios 1.2. y 5.1.-.</p>\n<h2 style=\"text-align: justify;\">Segunda sesión</h2>\n<p style=\"text-align: justify;\">Habiendo proporcionado diferentes manuales a nuestro alumnado -<em>Averamientu a la llingua asturiana</em>, Ramón d'Andrés y<em> Gramática de la Llingua Asturiana</em>, Academia de la Llingua Asturiana-, platearemos la creación de <strong>infografía interactiva. </strong>En ella, el alumnado ha de volcar los contenidos relativos a los apócopes -\"ho, ne, nin, manín...\"-, propios de Asturias, de tal manera que se defina cuáles son su características gramaticales primordiales y la función comunicativa que cumplen. Se tendrán en cuenta los criterios de evaluación 6.1. y 9.3.</p>\n<h2 style=\"text-align: justify;\">Tercera sesión</h2>\n<p style=\"text-align: justify;\">En la tercera sesión se trabajará la producción escrita en lengua asturiana -criterios de evaluación 5.1 y 5.2.-. Para ello, se creará un diseño de Canva colaborativo donde el alumnado, distribuido en grupos de cinco personas, tendrá que diseñar un <strong>cartel publicitario </strong>y un <em>slogan</em>, con los que se anime al resto de compañeros y compañeras a usar vocativos autóctonos como <em>manín</em>, <em>monín </em>y <em>nin </em>en detrimento de <em>bro</em>. No obstante, antes de acometer esta tarea, se necesitaría llevar a cabo un breve repaso de los recursos de los que echan mano la publicidad, con el fin de proveer al alumnado de los saberes necesarios. La aplicación utilizada será también Canva y, si se precisara algún tipo de imagen, podrían acudir a Crayon IA.</p>\n<h2 style=\"text-align: justify;\">Cuarta y quinta sesión</h2>\n<p style=\"text-align: justify;\">Las últimas dos sesiones se destinarán no solo a la <strong>grabación de un vídeo</strong> con el que se difunda el mensaje de nuestro estudiantado, sino también al <strong>diseño del guion</strong> que esquematice el contenido del mismo. Antes de comenzar a grabar, necesitamos delimitar nítidamente las partes del producto final y su distribución. Por ello, es necesario dedicar 55 minutos previos a esta tarea. El criterio 3.1, relativo a la producción oral- y el 6.1., con el que se evalúa la realización de trabajos que versen sobre elementos curriculares, serán evaluados en este producto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776068855130-zly08r708</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Medidas de accesibilidad e inclusión (DUA)</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Medidas de accesibilidad e inclusión (DUA)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776068855130-zly08r708</odePageId>
+      <odeBlockId>block-1776068856944-b523wtsrt</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776068855130-zly08r708</odePageId>
+          <odeBlockId>block-1776068856944-b523wtsrt</odeBlockId>
+          <odeIdeviceId>idevice-1776068856941-azd8qbrbd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Medidas de accesibilidad e inclusión (DUA)</h1>
+<p>Se adoptarán las siguientes medidas para garantizar su plena accesibilidad, participación y éxito en las actividades:</p>
+<h2>1-Flexibilidad en los tiempos y ritmos de trabajo</h2>
+<ul>
+<li style="text-align: justify;">Las actividades se adaptarán al ritmo de trabajo del estudiante, permitiendo tiempos ampliados para lectura, análisis de textos -orales y escritos- y elaboración de productos finales.</li>
+<li style="text-align: justify;">Se establecerán plazos parciales para cada fase (reflexión, infografía, vídeo) que le faciliten organizar el trabajo sin presión.</li>
+<li style="text-align: justify;">A todo ello se añade la variabilidad en los formatos de presentación y aprendizaje -aprendizaje cooperativo, aprendizaje por proyectos, <em>visual thinking</em>...-.</li>
+</ul>
+<h2>Textos y materiales en diferentes soportes</h2>
+<ul>
+<li style="text-align: justify;">Los materiales utilizados se comparten en diferentes formatos: desde textos escritos, pasando por contenidos audiovisuales, hasta mapas conceptuales. </li>
+<li>Posibilidad de expresar las ideas a través de diferentes canales: escrito, oral, gráfico o digital.</li>
+<li>Apoyo visual y lingüístico.</li>
+</ul>
+<h2>Uso de herramientas digitales accesibles</h2>
+<ul>
+<li>Plataformas como <em>Canva</em>, <em>Genially </em>o <em>Onedrive </em>se configurarán para facilitar la navegación, lectura y manipulación de contenidos.</li>
+<li>Se priorizará el uso de textos con buen contraste, tipografía legible y soporte auditivo para reforzar la comprensión. Por ejemplo, parte de los contenidos gramaticales utilizados en la infografía también se tratan en los vídeos proyectados en la primera sesión, vídeos que, a su vez, cuentan con subtítulos.</li>
+<li style="text-align: justify;">Se fomentará su autonomía y creatividad, asegurando que las actividades sean significativas y conectadas con su interés por el uso actual de la lengua asturiana.</li>
+</ul>
+<h2>Participación activa y motivadora</h2>
+<ul>
+<li style="text-align: justify;">Al inicio de nuestras sesiones, estableceremos una breve conversación con el alumnado, de manera que se recabe información sobre el progreso del mismo, a la vez que se ajustan nuestras sesiones a sus necesidades y motivaciones.</li>
+</ul>
+<h2>Adaptación de la evaluación</h2>
+<ul>
+<li style="text-align: justify;">Los criterios se ajustarán para valorar progreso individual, creatividad, comprensión y expresión en asturiano, sin penalizar por limitaciones de formato o velocidad de trabajo.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776068856941-azd8qbrbd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Medidas de accesibilidad e inclusión (DUA)</h1>\n<p>Se adoptarán las siguientes medidas para garantizar su plena accesibilidad, participación y éxito en las actividades:</p>\n<h2>1-Flexibilidad en los tiempos y ritmos de trabajo</h2>\n<ul>\n<li style=\"text-align: justify;\">Las actividades se adaptarán al ritmo de trabajo del estudiante, permitiendo tiempos ampliados para lectura, análisis de textos -orales y escritos- y elaboración de productos finales.</li>\n<li style=\"text-align: justify;\">Se establecerán plazos parciales para cada fase (reflexión, infografía, vídeo) que le faciliten organizar el trabajo sin presión.</li>\n<li style=\"text-align: justify;\">A todo ello se añade la variabilidad en los formatos de presentación y aprendizaje -aprendizaje cooperativo, aprendizaje por proyectos, <em>visual thinking</em>...-.</li>\n</ul>\n<h2>Textos y materiales en diferentes soportes</h2>\n<ul>\n<li style=\"text-align: justify;\">Los materiales utilizados se comparten en diferentes formatos: desde textos escritos, pasando por contenidos audiovisuales, hasta mapas conceptuales. </li>\n<li>Posibilidad de expresar las ideas a través de diferentes canales: escrito, oral, gráfico o digital.</li>\n<li>Apoyo visual y lingüístico.</li>\n</ul>\n<h2>Uso de herramientas digitales accesibles</h2>\n<ul>\n<li>Plataformas como <em>Canva</em>, <em>Genially </em>o <em>Onedrive </em>se configurarán para facilitar la navegación, lectura y manipulación de contenidos.</li>\n<li>Se priorizará el uso de textos con buen contraste, tipografía legible y soporte auditivo para reforzar la comprensión. Por ejemplo, parte de los contenidos gramaticales utilizados en la infografía también se tratan en los vídeos proyectados en la primera sesión, vídeos que, a su vez, cuentan con subtítulos.</li>\n<li style=\"text-align: justify;\">Se fomentará su autonomía y creatividad, asegurando que las actividades sean significativas y conectadas con su interés por el uso actual de la lengua asturiana.</li>\n</ul>\n<h2>Participación activa y motivadora</h2>\n<ul>\n<li style=\"text-align: justify;\">Al inicio de nuestras sesiones, estableceremos una breve conversación con el alumnado, de manera que se recabe información sobre el progreso del mismo, a la vez que se ajustan nuestras sesiones a sus necesidades y motivaciones.</li>\n</ul>\n<h2>Adaptación de la evaluación</h2>\n<ul>\n<li style=\"text-align: justify;\">Los criterios se ajustarán para valorar progreso individual, creatividad, comprensión y expresión en asturiano, sin penalizar por limitaciones de formato o velocidad de trabajo.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776069987038-5kpf0zv4o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Material</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Material</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776069987038-5kpf0zv4o</odePageId>
+      <odeBlockId>block-1776069989087-g3zxnuj7e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776069987038-5kpf0zv4o</odePageId>
+          <odeBlockId>block-1776069989087-g3zxnuj7e</odeBlockId>
+          <odeIdeviceId>idevice-1776069989085-mbqxvw2v9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Material</h1>
+<h2>Programas y dispositivos susceptibles de ser utilizados</h2>
+<p>Podemos recurrir a los siguientes:</p>
+<ul>
+<li style="text-align: justify;">Ordenador o tableta -destinados a la búsqueda de información y a la elaboración de los diferentes productos-.</li>
+<li style="text-align: justify;">Canva o Genially -provechosos para la realización de la infografía-.</li>
+<li style="text-align: justify;">Onedrive -puede utilizarse para elaborar, de forma cooperativa, el guion del vídeo final-.</li>
+<li style="text-align: justify;">Audacity o Bandlab -herramientas que sirven para editar contenidos audiovisuales-.</li>
+</ul>
+<p></p>
+<h2>Recursos en línea</h2>
+<p>Se describen a continuación:</p>
+<ul>
+<li>Los ya mencionados vídeos de <strong><em>Ser asturianu</em></strong>.</li>
+<li style="text-align: justify;">Vídeos que abordan asuntos de gramática asturiana, tales como: "<strong>Clases d'asturianu</strong>" -minuto 7:32: "apócopes, interxeiciones" (<a href="https://www.youtube.com/watch?v=dVfghJZmQCs">https://www.youtube.com/watch?v=dVfghJZmQCs</a>)- o "<strong>Deprendi Asturianu</strong>" -contenido producido por la plataforma Playpresta-.</li>
+<li><strong>Atlas Sonoru de la Llingua Asturiana</strong> -sección cultural <em>online</em>-.</li>
+</ul>
+<h2>Recursos físicos</h2>
+<p>Entre los recursos físicos a los que echaremos mano, podemos destacar la ficha en la que volcarán su reflexión y bolígrafos.</p>
+<h2>Recursos del centro</h2>
+<p>El aula TIC, las tabletas, los altavoces y el proyector son los recursos del centro con los que trabajaremos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776069989085-mbqxvw2v9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Material</h1>\n<h2>Programas y dispositivos susceptibles de ser utilizados</h2>\n<p>Podemos recurrir a los siguientes:</p>\n<ul>\n<li style=\"text-align: justify;\">Ordenador o tableta -destinados a la búsqueda de información y a la elaboración de los diferentes productos-.</li>\n<li style=\"text-align: justify;\">Canva o Genially -provechosos para la realización de la infografía-.</li>\n<li style=\"text-align: justify;\">Onedrive -puede utilizarse para elaborar, de forma cooperativa, el guion del vídeo final-.</li>\n<li style=\"text-align: justify;\">Audacity o Bandlab -herramientas que sirven para editar contenidos audiovisuales-.</li>\n</ul>\n<p></p>\n<h2>Recursos en línea</h2>\n<p>Se describen a continuación:</p>\n<ul>\n<li>Los ya mencionados vídeos de <strong><em>Ser asturianu</em></strong>.</li>\n<li style=\"text-align: justify;\">Vídeos que abordan asuntos de gramática asturiana, tales como: \"<strong>Clases d'asturianu</strong>\" -minuto 7:32: \"apócopes, interxeiciones\" (<a href=\"https://www.youtube.com/watch?v=dVfghJZmQCs\">https://www.youtube.com/watch?v=dVfghJZmQCs</a>)- o \"<strong>Deprendi Asturianu</strong>\" -contenido producido por la plataforma Playpresta-.</li>\n<li><strong>Atlas Sonoru de la Llingua Asturiana</strong> -sección cultural <em>online</em>-.</li>\n</ul>\n<h2>Recursos físicos</h2>\n<p>Entre los recursos físicos a los que echaremos mano, podemos destacar la ficha en la que volcarán su reflexión y bolígrafos.</p>\n<h2>Recursos del centro</h2>\n<p>El aula TIC, las tabletas, los altavoces y el proyector son los recursos del centro con los que trabajaremos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776070797897-3y3ulsmrj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776070797897-3y3ulsmrj</odePageId>
+      <odeBlockId>block-1776070799869-5fuc3n29u</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776070797897-3y3ulsmrj</odePageId>
+          <odeBlockId>block-1776070799869-5fuc3n29u</odeBlockId>
+          <odeIdeviceId>idevice-1776070799867-aevhlgl34</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Evaluación</h1>
+<p style="text-align: justify;">Acorde con la Programación Docente, la evaluación será continua, teniendo en cuenta tanto el proceso de trabajo como los productos finales. Se valorará la evolución de los alumnos y de las alumnas, su implicación, la calidad lingüística de sus producciones orales y escritas, así como, el uso adecuado de las herramientas digitales.</p>
+<h2 style="text-align: justify;">Instrumentos de evaluación</h2>
+<p>Se utilizarán los siguientes:</p>
+<ul>
+<li><strong>Observación directa</strong> del trabajo en el aula -sobre todo, en la sesiones en las que se emplee el aprendizaje cooperativo-. Para ello, lograr el máximo grado de objetividad utilizaremos una lista de cotejo.</li>
+<li><strong>Revisión de los productos entregados</strong>: ficha inicial de comprensión auditiva y de reflexión sobre la diversidad lingüística, infografía y vídeo final.</li>
+<li><strong>Autoevaluación oral y escrita</strong>, que tendrá lugar al finalizar Situación de Aprendizaje.</li>
+<li><strong>Rúbricas </strong>con las que se evaluarán los tres productos entregados.</li>
+</ul>
+<h2>Ponderación</h2>
+<p style="text-align: justify;">La ponderación concordará con lo establecido en la Programación Docente, diseñada por el Departamento. Según este documento, a cada Competencia Específica -contamos con diez en la materia de Lengua Asturiana y Literatura-  se le ha asignado un peso del 10%. Como hemos señalado anteriormente, cada producto está asociado a unos criterios determinados, de manera su aportación a la nota final se realizará acorde a los mismos.</p>
+<h2 style="text-align: justify;">Plazos de entrega</h2>
+<p>Como hemos señalado, la Situación de Aprendizaje ocupará, <em>grosso modo</em>, un plazo de cinco sesiones:</p>
+<ul>
+<li>Durante la primera sesión, se llevarán a cabo las actividades de comprensión oral y de reflexión, las cuales se plasmarán en una ficha que entregarán <strong>al final de la clase</strong>.</li>
+<li>En la segunda sesión, se realizará la infografía. Si bien podría entregarse al final de la hora, dejaríamos de un <strong>plazo de una semana</strong> para que nos la entreguen vía Teams.</li>
+<li>En cuanto vídeo final, una vez se hallan realizado todos los procedimientos necesarios, deberá ser entregado también en un <strong>plazo de una semana</strong>.</li>
+</ul>
+<p><br /></p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776070799867-aevhlgl34","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Evaluación</h1>\n<p style=\"text-align: justify;\">Acorde con la Programación Docente, la evaluación será continua, teniendo en cuenta tanto el proceso de trabajo como los productos finales. Se valorará la evolución de los alumnos y de las alumnas, su implicación, la calidad lingüística de sus producciones orales y escritas, así como, el uso adecuado de las herramientas digitales.</p>\n<h2 style=\"text-align: justify;\">Instrumentos de evaluación</h2>\n<p>Se utilizarán los siguientes:</p>\n<ul>\n<li><strong>Observación directa</strong> del trabajo en el aula -sobre todo, en la sesiones en las que se emplee el aprendizaje cooperativo-. Para ello, lograr el máximo grado de objetividad utilizaremos una lista de cotejo.</li>\n<li><strong>Revisión de los productos entregados</strong>: ficha inicial de comprensión auditiva y de reflexión sobre la diversidad lingüística, infografía y vídeo final.</li>\n<li><strong>Autoevaluación oral y escrita</strong>, que tendrá lugar al finalizar Situación de Aprendizaje.</li>\n<li><strong>Rúbricas </strong>con las que se evaluarán los tres productos entregados.</li>\n</ul>\n<h2>Ponderación</h2>\n<p style=\"text-align: justify;\">La ponderación concordará con lo establecido en la Programación Docente, diseñada por el Departamento. Según este documento, a cada Competencia Específica -contamos con diez en la materia de Lengua Asturiana y Literatura-  se le ha asignado un peso del 10%. Como hemos señalado anteriormente, cada producto está asociado a unos criterios determinados, de manera su aportación a la nota final se realizará acorde a los mismos.</p>\n<h2 style=\"text-align: justify;\">Plazos de entrega</h2>\n<p>Como hemos señalado, la Situación de Aprendizaje ocupará, <em>grosso modo</em>, un plazo de cinco sesiones:</p>\n<ul>\n<li>Durante la primera sesión, se llevarán a cabo las actividades de comprensión oral y de reflexión, las cuales se plasmarán en una ficha que entregarán <strong>al final de la clase</strong>.</li>\n<li>En la segunda sesión, se realizará la infografía. Si bien podría entregarse al final de la hora, dejaríamos de un <strong>plazo de una semana</strong> para que nos la entreguen vía Teams.</li>\n<li>En cuanto vídeo final, una vez se hallan realizado todos los procedimientos necesarios, deberá ser entregado también en un <strong>plazo de una semana</strong>.</li>\n</ul>\n<p><br /></p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776072587135-qwmoy331l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Gamificación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gamificación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776072587135-qwmoy331l</odePageId>
+      <odeBlockId>block-1776072617147-cva5b8lt4</odeBlockId>
+      <blockName>Crucigrama</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776072587135-qwmoy331l</odePageId>
+          <odeBlockId>block-1776072617147-cva5b8lt4</odeBlockId>
+          <odeIdeviceId>idevice-1776072617144-kftig3t9n</odeIdeviceId>
+          <odeIdeviceTypeName>crossword</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="crucigrama-IDevice">
+       <div class="game-evaluation-ids js-hidden" data-id="idevice-1776072617144-kftig3t9n" data-evaluationb="false" data-evaluationid="6a75ff69-e664-46da-b2c6-970c9adeea06"></div>
+            <div class="crucigrama-version js-hidden">1</div>
+            <div class="crucigrama-feedback-game"></div>
+            <div class="crucigrama-instructions gameQP-instructions"><p>Llei les definiciones y, darréu, completa'l siguiente crucigrama.</p></div>
+            <div class="crucigrama-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DE%FE%F7%FB%B2%FE%F7%E1%B2%F6%F7%F4%FB%FC%FB%F1%FB%FD%FC%F7%E1%B2%EB%BE%B2%F6%F3%E0%E0%7B%E7%BE%B2%F1%FD%FF%E2%FE%F7%E6%F3%B5%FE%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F1%E0%E7%F1%FB%F5%E0%F3%FF%F3%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E5%FD%E0%F6%B0%A8%B0%DA%FD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B2%E2%E0%FD%F1%F7%F6%F7%FC%E6%F7%B2%F6%F7%FE%B2%F3%E2a%F1%FD%E2%F7%B2%F6%B5%FA%FD%FF%F7%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DC%F7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B2%E2%E0%FD%F1%F7%F6%F7%FC%E6%F7%B2%F6%F7%FE%B2%F3%E2a%F1%FD%E2%F7%B2%F6%F7%B2%FC%F7c%F3%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DF%F3%FC%7F%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B2%FE%FE%F3%E0%F5%F3%B2%E2%E0%FD%F1%F7%F6%F7%FC%E6%F7%B2%F6%F7%FE%B2%E6%7B%E0%FF%FB%FC%E7%B2%CE%B0%FA%F7%E0%FF%F3%FC%7F%FC%CE%B0%CE%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DC%FB%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B2%F1%E7%E0%E6%FB%F3%B2%E2%E0%FD%F1%F7%F6%F7%FC%E6%F7%B2%F6%F7%FE%B2%E6%7B%E0%FF%FB%FC%E7%B2%CE%B0%FA%F7%E0%FF%F3%FC%7F%FC%CE%B0%CE%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DF%FD%FC%7F%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B2%E2%E0%FD%E2%FB%F3%B2%F6%F7%B2%C4%FB%FE%FE%F3%E4%FB%F1%FB%FD%E1%F3%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D3%E2a%F1%FD%E2%F7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D4%F7%FCa%FF%F7%FC%E7%B2%FE%FE%FB%FC%F5n%7F%E1%E6%FB%F1%FD%B2%F0%F3%E1s%E7%B2%FC%F7%FE%B2%F3%F1%FD%E0%E6%F3%FF%FB%F7%FC%E6%E7%B2%F6%B5%E7%FC%B2%E6%7B%E0%FF%FB%FC%E7%B2%FFs%E1%B2%FE%FE%F3%E0%F5%E7%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C4%FD%F1%F3%E6%FB%E4%E7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D4%E7%FC%F1%FBa%FC%B2%E1%FB%FC%E6s%F1%E6%FB%F1%F3%BE%B2%F6%B5%7F%FC%F6%FD%FE%F7%B2%F3%E2%F7%FE%F3%E6%FB%E4%F3%BE%B2%E3%E7%F7%B2%F6%F7%E1%F7%FF%E2%F7c%F7%FC%B2%FE%F7%E1%B2%FB%FC%E6%F7%E0%EA%F7%FB%F1%FB%FD%FC%F7%E1%B2%CE%B0%FA%FD%BE%B2%FC%F7%BE%B2%FC%FB%FC%BC%BC%BC%CE%B0%CE%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DB%FC%E6%F7%E0%EA%F7%FB%F1%FBa%FC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%F3%E6%F7%F5%FD%E0%7F%F3%B2%FF%FD%E0%F4%FD%FEa%EA%FB%F1%F3%B2%F6%F7%B2%CE%B0%FA%FD%BE%B2%FC%F7%BE%B2%FC%FB%FC%BC%BC%BC%CE%B0%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%E6%E0%E7%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FE%F6%F7%B0%A8%E6%E0%E7%F7%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A4%F3%A5%A7%F4%F4%A4%AB%BF%F7%A4%A4%A6%BF%A6%A4%F6%F3%BF%F0%A0%F1%A4%BF%AB%A5%A2%F1%AB%F3%F6%F7%F7%F3%A2%A4%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%A3%A2%A2%B0%BE%B0%F6%FB%F4%F4%FB%F1%E7%FE%E6%EB%B0%A8%B0%A3%A2%A2%B0%BE%B0%E6%FB%FF%F7%B0%A8%B0%A2%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A4%A2%A5%A0%A4%A3%A5%A3%A6%A6%BF%F9%F4%E6%FB%F5%A1%E6%AB%FC%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%C2%E0%FD%E2%FD%E0%F1%FB%FD%FC%F3%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%FD%B2%F7%EA%E2%E0%F7%E1%FBa%FC%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B03%D0%FB%F7%FC%B3%B0%BE%B0%FF%F5%E1%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B03%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B2%FE%F3%E1%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%DE%FD%F3%F6%FB%FC%F5%B0%A8%B0%D1%F3%E0%F5%F3%FC%F6%FD%BC%B2%D7%E1%E2%F7%E0%F7%BE%B2%E2%FD%E0%B2%F4%F3%E4%FD%E0%BC%BC%BC%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B0%D7%FE%B2%F8%E7%F7%F5%FD%B2%FA%F3%B2%E6%F7%E0%FF%FB%FC%F3%F6%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B2%D3%F1%FB%F7%E0%E6%FD%E1%A8%B2%B7%E1%B2%F6%F7%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%C1%F7%FE%F7%F1%E6%C5%FD%E0%F6%B0%A8%B0%DA%F3%E8%B2%F1%FE%FB%F1%B2%F7%FC%B2%F7%FE%B2%F1%E7%F3%F6%E0%F3%F6%FD%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%E2%F3%E0%F3%B2%E4%F7%E0%B2%FE%F3%B2%F6%F7%F4%FB%FC%FB%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%E1%B0%A8%B0%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C4%F7%E0%E6%FB%F1%F3%FE%E1%B0%A8%B0%C4%F7%E0%E6%FB%F1%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D6%F7%F4%FB%FC%FB%E6%FB%FD%FC%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%F6%F7%F4%FB%FC%FB%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D0%F3%F1%F9%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%FB%FF%F3%F5%F7%FC%B2%F6%F7%B2%F4%FD%FC%F6%FD%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B0%EF%EF</div>
+            
+            
+            
+            
+            <div class="crucigrama-bns js-hidden">Su navegador no es compatible con esta herramienta.</div>
+        </div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776073968827-xa3wd6oas</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Rúbricas</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbricas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776105191952-7x4tbwtra</odePageId>
+  <odeParentPageId>page-1776073968827-xa3wd6oas</odeParentPageId>
+  <pageName>Rúbrica para evaluar la exposición oral (3.1.)</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica para evaluar la exposición oral (3.1.)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776105191952-7x4tbwtra</odePageId>
+      <odeBlockId>block-1776105200118-gu7yt9n5l</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776105191952-7x4tbwtra</odePageId>
+          <odeBlockId>block-1776105200118-gu7yt9n5l</odeBlockId>
+          <odeIdeviceId>idevice-1776105200115-vxcd48xp7</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<table class='exe-table'><caption>Rúbrica para evaluar la exposición oral</caption><thead><tr><th>&nbsp;</th><th>4 Excelente</th><th>3 Satisfactorio</th><th>2 Mejorable</th><th>1 Insuficiente</th></tr></thead><tbody><tr><th>Habla</th><td>Habla despacio y con gran  claridad. <span>(4)</span></td><td>La mayoría del tiempo, habla despacio y con claridad. <span>(3)</span></td><td>Unas veces habla despacio y con claridad, pero otras se acelera y se le entiende mal. <span>(2)</span></td><td>Habla rápido o se detiene demasiado a la hora de hablar. Además su pronunciación no es buena. <span>(1)</span></td></tr><tr><th>Vocabulario</th><td>Usa vocabulario apropiado para la audiencia. Aumenta el vocabulario de la audiencia definiendo las palabras que podrían ser nuevas para ésta. <span>(4)</span></td><td>Usa vocabulario apropiado para la audiencia. Incluye 1-2 palabras que podrían ser nuevas para la mayor parte de la audiencia, pero no las define. <span>(3)</span></td><td>Usa vocabulario apropiado para la audiencia. No incluye vocabulario que podría ser nuevo para la audiencia. <span>(2)</span></td><td>Usa varias (5 o más) palabras o frases que no son entendidas por la audiencia. <span>(1)</span></td></tr><tr><th>Volumen</th><td>El volumen es lo suficientemente alto para ser escuchado por todos los miembros de la audiencia a través de toda la presentación. <span>(4)</span></td><td>El volumen es lo suficientemente alto para ser escuchado por todos los miembros de la audiencia al menos 90% del tiempo. <span>(3)</span></td><td>El volumen es lo suficientemente alto para ser escuchado por todos los miembros de la audiencia al menos el 80% del tiempo. <span>(2)</span></td><td>El volumen con frecuencia es muy débil para ser escuchado por todos los miembros de la audiencia. <span>(1)</span></td></tr><tr><th>Comprensión</th><td>El estudiante puede con precisión contestar casi todas las preguntas planteadas sobre el tema por sus compañeros de clase. <span>(4)</span></td><td>El estudiante puede con precisión contestar la mayoría de las preguntas planteadas sobre el tema por sus compañeros de clase. <span>(3)</span></td><td>El estudiante puede con precisión contestar unas pocas preguntas planteadas sobre el tema por sus compañeros de clase. <span>(2)</span></td><td>El estudiante no puede contestar las preguntas planteadas sobre el tema por sus compañeros de clase. <span>(1)</span></td></tr><tr><th>Postura del cuerpo y contacto visual</th><td>A la hora de hablar la postura y el gesto son muy adecuados. Mira a todos los compañeros con total naturalidad. <span>(4)</span></td><td>La mayoría del tiempo la postura y el gesto son adecuados y casi siempre mira a   los compañeros mientras habla. <span>(3)</span></td><td>Algunas veces, mantiene la postura y  el gesto adecuados, y otras no. En ocasiones mira a sus compañeros. <span>(2)</span></td><td>No mantiene la postura y gesto propios de una exposición oral y, la mayoría de las veces, no mira a sus compañeros. <span>(1)</span></td></tr><tr><th>Contenido</th><td>Demuestra un completo entendimiento del tema que expone. <span>(4)</span></td><td>Demuestra un buen entendimiento del tema que expone. <span>(3)</span></td><td>Demuestra un buen entendimiento de partes del tema que expone. <span>(2)</span></td><td>No parece entender muy bien el tema que expone. <span>(1)</span></td></tr></tbody></table><p class="exe-rubrics-authorship"><a href="http://cedec.intef.es/" target="_blank" class="author" rel="noopener">CEDEC</a>. <span class="title"><em>Rúbrica para evaluar la exposición oral</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY-SA">CC BY-SA</a>)</span></p><ul class="exe-rubrics-strings"><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li></ul>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776105451012-9zrvdrjaf</odePageId>
+  <odeParentPageId>page-1776073968827-xa3wd6oas</odeParentPageId>
+  <pageName>Rúbrica para evaluar la infografía (5.2.,6.1., 9.3.)</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica para evaluar la infografía (5.2.,6.1., 9.3.)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Rúbrica para evaluar la infografía (5.2.,6.1., 9.3.)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776105451012-9zrvdrjaf</odePageId>
+      <odeBlockId>block-1776105466266-03sh2hm7x</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776105451012-9zrvdrjaf</odePageId>
+          <odeBlockId>block-1776105466266-03sh2hm7x</odeBlockId>
+          <odeIdeviceId>idevice-1776105466265-ers298u26</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<table class='exe-table'><caption>Rúbrica para evaluar una infografía</caption><thead><tr><th>&nbsp;</th><th>4 Excelente</th><th>3 Satisfactorio</th><th>2 Mejorable</th><th>1 Insuficiente</th></tr></thead><tbody><tr><th>Patrón organizativo</th><td>Están presentes todos los elementos propios de una infografía (título, cuerpo, fuentes y créditos), existe un equilibrio perfecto entre el texto y la imagen. <span>(4)</span></td><td>Están presentes todos los elementos propios de una infografía (título, cuerpo, fuentes y créditos), la información visual y textual están bastante bien  equilibradas. <span>(3)</span></td><td>Falta alguno de los elementos característicos de una infografía (título, cuerpo, fuentes o créditos) y/o no existe un buen equilibrio entre la información visual y  textual. <span>(2)</span></td><td>Solo presenta uno o dos de los elementos propios de una infografía (título, cuerpo, fuentes o créditos) y/o la información visual y textual no está equilibrada. <span>(1)</span></td></tr><tr><th>Diseño</th><td>La información está distribuida de una manera visualmente muy atractiva, la combinación de colores es muy armónica y la tipografía empleada es legible y muy apropiada. <span>(4)</span></td><td>La información está distribuida de una manera visualmente bastante atractiva, la combinación de colores es adecuada y la tipografía empleada es legible y apropiada. <span>(3)</span></td><td>La información está distribuida de una manera visualmente poco atractiva, los colores no se combinan de una manera demasiado armónica y/o la tipografía no es la más apropiada. <span>(2)</span></td><td>La información está distribuida de una visualmente nada atractiva, los colores no se combinan de manera armónica y/o la tipografía empleada es inapropiada y poco legible. <span>(1)</span></td></tr><tr><th>Contenido</th><td>En la infografía aparecen recogidos con mucha claridad  todos y cada uno de los conceptos e ideas  claves del tema. <span>(4)</span></td><td>En la infografía  aparecen recogidas con bastante claridad todas o la mayor parte de las ideas claves del tema. <span>(3)</span></td><td>En la infografía no aparecen recogidas todas las ideas claves del tema pero sí las más relevantes. <span>(2)</span></td><td>En la infografía no se reflejan la mayor parte de las ideas fundamentales del tema. <span>(1)</span></td></tr><tr><th>Elementos visuales</th><td>Todas las imágenes empleadas tienen licencia CC, poseen unas dimensiones perfectas y apoyan con total claridad el mensaje que se quiere transmitir. <span>(4)</span></td><td>Todas las imágenes empleadas tienen una licencia CC, poseen unas dimensiones adecuadas y apoyan con claridad el mensaje que se quiere transmitir. <span>(3)</span></td><td>No todas las imágenes empleadas tienen licencia CC. Además, alguna de ellas no posee las dimensiones adecuadas y/o no apoya de una manera clara el mensaje que se quiere transmitir. <span>(2)</span></td><td>La mayor parte de las imágenes no tienen licencia CC, no poseen unas dimensiones adecuadas y no se adecúan al mensaje que se quiere transmitir. <span>(1)</span></td></tr><tr><th>Corrección lingüística</th><td>No se aprecian errores ortográficos, morfosintácticos ni de puntuación. <span>(4)</span></td><td>Aparecen uno o dos errores ortográficos, morfosintácticos o de puntuación. <span>(3)</span></td><td>Aparecen tres o cuatro errores ortográficos, morfosintácticos o de puntuación. <span>(2)</span></td><td>Aparecen cinco o más errores ortográficos, morfosintácticos o de puntuación. <span>(1)</span></td></tr></tbody></table><p class="exe-rubrics-authorship"><a href="http://cedec.intef.es/" target="_blank" class="author" rel="noopener">CEDEC</a>. <span class="title"><em>Rúbrica para evaluar una infografía</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY-SA">CC BY-SA</a>)</span></p><ul class="exe-rubrics-strings"><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li></ul>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776107352150-jeny84psj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Diccionario de términos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Diccionario de términos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776107352150-jeny84psj</odePageId>
+      <odeBlockId>block-1776107356531-qivhuwgol</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776107352150-jeny84psj</odePageId>
+          <odeBlockId>block-1776107356531-qivhuwgol</odeBlockId>
+          <odeIdeviceId>idevice-1776107356528-rasmnce6z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1>Diccionario de términos</h1>
+<ul>
+<li style="text-align: justify;"><strong>Apócope: </strong>Supresión de uno o varios sonidos al final de una palabra. En asturiano, es frecuente en formas como “ho”, “ne” o “nin”, que proceden de palabras más largas.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/Camiseta-Asturias-Calla-ho_poster-800x1067.jpg" width="127" height="169" alt="Interxección" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+<ul>
+<li style="text-align: justify;"><strong>Función apelativa:</strong> Función del lenguaje que tiene como objetivo influir en el receptor, llamar su atención o provocar una respuesta. Es habitual en órdenes, preguntas o llamadas directas.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/maxresdefault.jpg" width="357" height="135" alt="Función apelativa" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<ul>
+<li style="text-align: justify;"><strong>Interjección: </strong>Palabra o expresión breve que expresa emociones, sentimientos o reacciones (sorpresa, dolor, alegría, etc.), como “¡ay!”, “¡oh!” o “¡eh!”.</li>
+<li style="text-align: justify;"><strong>Variedades diatópicas:</strong> Diferencias lingüísticas que se producen según el lugar geográfico. Son las distintas formas de hablar una lengua en diferentes zonas o regiones.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/images.jpeg" width="264" height="191" alt="Variedades diatópicas" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<ul>
+<li style="text-align: justify;"><strong>Vocativo</strong>: Palabra o grupo de palabras que se utilizan para llamar, nombrar o dirigirse directamente a una persona dentro de una oración. Por ejemplo: “María, ven aquí”.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776107356528-rasmnce6z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1>Diccionario de términos</h1>\n<ul>\n<li style=\"text-align: justify;\"><strong>Apócope: </strong>Supresión de uno o varios sonidos al final de una palabra. En asturiano, es frecuente en formas como “ho”, “ne” o “nin”, que proceden de palabras más largas.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/Camiseta-Asturias-Calla-ho_poster-800x1067.jpg\" width=\"127\" height=\"169\" alt=\"Interxección\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Función apelativa:</strong> Función del lenguaje que tiene como objetivo influir en el receptor, llamar su atención o provocar una respuesta. Es habitual en órdenes, preguntas o llamadas directas.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/maxresdefault.jpg\" width=\"357\" height=\"135\" alt=\"Función apelativa\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Interjección: </strong>Palabra o expresión breve que expresa emociones, sentimientos o reacciones (sorpresa, dolor, alegría, etc.), como “¡ay!”, “¡oh!” o “¡eh!”.</li>\n<li style=\"text-align: justify;\"><strong>Variedades diatópicas:</strong> Diferencias lingüísticas que se producen según el lugar geográfico. Son las distintas formas de hablar una lengua en diferentes zonas o regiones.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/images.jpeg\" width=\"264\" height=\"191\" alt=\"Variedades diatópicas\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Vocativo</strong>: Palabra o grupo de palabras que se utilizan para llamar, nombrar o dirigirse directamente a una persona dentro de una oración. Por ejemplo: “María, ven aquí”.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776108089630-dirsdw1et</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776108089630-dirsdw1et</odePageId>
+      <odeBlockId>block-1776108100919-eqvlocn9b</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776108089630-dirsdw1et</odePageId>
+          <odeBlockId>block-1776108100919-eqvlocn9b</odeBlockId>
+          <odeIdeviceId>idevice-1776108100919-ea7ocmqt4</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>L'intierru del bro</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Propuesta para el alumnado</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Mario García Rodríguez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
